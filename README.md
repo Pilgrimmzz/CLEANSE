@@ -12,9 +12,6 @@ Play Cleanse directly in your browser:
 
 **https://pilgrimmzz.itch.io/cleanse**
 
-## Full Project
-
-**https://drive.google.com/file/d/1TpFLkxg1pp3LwC1q-2e1hzjGDoO_2fvE/view?usp=sharing**
 ---
 
 ## 📖 About the Game
@@ -84,6 +81,7 @@ Players will encounter different types of enemies throughout the game, each with
 
 ---
 
+
 ## 📌 Project Information
 
 This game was developed as a final semester project (UAS).
@@ -92,6 +90,9 @@ This game was developed as a final semester project (UAS).
 **Engine:** Unity 6  
 **Developer:** Student Project
 
+## Full Project
+
+**https://drive.google.com/file/d/1TpFLkxg1pp3LwC1q-2e1hzjGDoO_2fvE/view?usp=sharing**
 ---
 
 ## Credits
