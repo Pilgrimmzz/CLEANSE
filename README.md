@@ -10,7 +10,7 @@ Fight against various enemies, survive dangerous environments, and complete each
 
 Play Cleanse directly in your browser:
 
-**[[PLAY CLEANSE ON ITCH.IO](PASTE_YOUR_ITCH_IO_LINK_HERE)](https://pilgrimmzz.itch.io/cleanse)**
+**https://pilgrimmzz.itch.io/cleanse**
 
 ---
 
